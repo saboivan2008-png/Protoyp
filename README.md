@@ -1,0 +1,2 @@
+# Mobile-trinity
+Integrovaný systém 
