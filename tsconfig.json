@@ -1,0 +1,14 @@
+{
+  "name": "trinityv2",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node dist/TrinityV2.js",
+    "build": "tsc",
+    "test": "echo \"No tests yet\""
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}

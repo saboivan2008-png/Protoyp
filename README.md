@@ -1,0 +1,21 @@
+trinityv2/
+  package.json
+  tsconfig.json
+  README.md
+  src/
+    core/
+      constitution.ts
+      policyEngine.ts
+      orchestrator.ts
+      audit.ts
+    agents/
+      memoryAgent.ts
+      skillAgent.ts
+      evalAgent.ts
+      appAgent.ts
+      index.ts
+    selfwrite/
+      selfwrite.ts
+      verifier.ts
+      activationGate.ts
+    TrinityV2.ts
